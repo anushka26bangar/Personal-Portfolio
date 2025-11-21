@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anushka - Web Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ===== HEADER ===== -->
+    <header>
+      <div class="header-container">
+        <a href="#" class="logo">Anushka</a>
+        <nav id="nav">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="home">
+      <h1>Hi, I'm Anushka — Web Developer</h1>
+      <p>
+        I craft beautiful, responsive websites and applications that combine
+        stunning design with seamless functionality. Let's bring your ideas to
+        life.
+      </p>
+      <a href="#contact" class="cta-button">Contact Me</a>
+    </section>
+
+    <!-- ===== SKILLS SECTION ===== -->
+    <section class="skills" id="skills">
+      <div class="skills-container">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-grid" id="skills-grid">
+          <div class="skill-card">
+            <div class="skill-icon">🎨</div>
+            <h3>HTML</h3>
+            <p>Semantic and accessible markup for modern web applications</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">🎭</div>
+            <h3>CSS</h3>
+            <p>Responsive design and beautiful styling with clean code</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">⚡</div>
+            <h3>JavaScript</h3>
+            <p>Interactive features and dynamic user experiences</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">⚛️</div>
+            <h3>React</h3>
+            <p>Component-based architecture and state management</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">🚀</div>
+            <h3>Node.js</h3>
+            <p>Backend development and server-side applications</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">🗄️</div>
+            <h3>MongoDB</h3>
+            <p>NoSQL database design and data management</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer id="contact">
+      <div class="footer-container">
+        <div class="social-links">
+          <a href="https://linkedin.com" target="_blank" title="LinkedIn">in</a>
+          <a href="https://github.com" target="_blank" title="GitHub">⌘</a>
+          <a href="mailto:hello@example.com" title="Email">✉</a>
+          <a href="https://twitter.com" target="_blank" title="Twitter">𝕏</a>
+        </div>
+        <p class="footer-text">&copy; 2025 Anushka. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      const hamburger = document.getElementById("hamburger");
+      const nav = document.getElementById("nav");
+
+      hamburger.addEventListener("click", () => {
+        hamburger.classList.toggle("active");
+        nav.classList.toggle("active");
+      });
+
+      // Close menu when a link is clicked
+      const navLinks = nav.querySelectorAll("a");
+      navLinks.forEach((link) => {
+        link.addEventListener("click", () => {
+          hamburger.classList.remove("active");
+          nav.classList.remove("active");
+        });
+      });
+    </script>
+  </body>
+</html>
